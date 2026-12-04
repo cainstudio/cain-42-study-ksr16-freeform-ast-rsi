@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001623",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T02:45:07Z",
+  "sealed_merkle_root": "e993fd4774557726771a709d1d78a9287a1b8f6b8f113f92151ac12576f24459",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]

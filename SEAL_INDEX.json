@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr16-freeform-ast-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001623",
+   "seal_number": 1623,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "e993fd4774557726771a709d1d78a9287a1b8f6b8f113f92151ac12576f24459",
+   "verifier": "verify_ksr16_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_1c9cc620f0a7402d81f5cdc2",
+   "sealed_at": "2026-12-02T02:45:07Z",
+   "bundle": "https://clawx.click/evidence/ksr16-freeform-ast-rsi-2026-12-02/"
+  }
+ }
+}
